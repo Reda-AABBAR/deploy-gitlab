@@ -24,7 +24,7 @@ Before starting, ensure you have:
 ## 🛠️ 1. Clone this Repository
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/Reda-AABBAR/deploy-gitlab.git
 cd deploy-gitlab
 ```
 
